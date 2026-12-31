@@ -1,5 +1,7 @@
 # sparkpipe-rs
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 Rust core for the sparkpipe LLM serving engine, which targets rings of up to 16x NVIDIA DGX Spark GB10 nodes (sm_121a). This is a fork-in-progress: the orchestration plane moves to Rust, while the CUDA kernels, per-model drivers, and RDMA transport stay in C/CUDA behind a narrow FFI seam.
 
 ## What is in the workspace
